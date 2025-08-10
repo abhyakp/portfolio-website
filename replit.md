@@ -57,4 +57,8 @@ Preferred communication style: Simple, everyday language.
 - **Meta tags**: Comprehensive meta information for social sharing and SEO
 - **Analytics integration points**: Ready for Google Analytics or similar services (can be added to `<head>`)
 
-Note: All external links and contact information are currently placeholder values that should be updated with actual information before deployment.
+## Recent Updates
+- **Profile Image Integration (Aug 10, 2025)**: Added Abhijith's professional profile photo to hero section with circular styling, teal border, and responsive layout
+- **Resume Integration (Aug 10, 2025)**: Added downloadable PDF resume (resume.pdf) accessible via hero section download button
+
+Note: Contact information and social links should be updated with actual information before deployment.
