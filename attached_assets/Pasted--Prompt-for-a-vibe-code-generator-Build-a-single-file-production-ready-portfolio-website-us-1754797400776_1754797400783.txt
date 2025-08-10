@@ -1,0 +1,72 @@
+<!--
+Prompt for a "vibe code" generator: Build a single-file, production-ready portfolio website using only HTML, CSS, and vanilla JavaScript.
+Target user: Abhijith A Kumar — Node.js & Flutter developer.
+Key facts to include: Name: "Abhijith A Kumar" | Experience: 7 years | Projects: 400+ projects
+Requirements:
+  • Single-file deliverable: index.html containing HTML, internal CSS (in <style>), and JS (in <script>). No build tools, no frameworks.
+  • Responsive layout: mobile-first, works well at 360px -> 1440px.
+  • Lightweight & performant: minimal DOM, optimized images (use placeholders), defer non-critical JS.
+  • Accessible: semantic HTML, proper alt text, keyboard navigable, color contrast.
+  • SEO-friendly: meta tags (title, description), structured data (JSON-LD) for person/portfolio.
+  • Modern yet simple visual vibe: clean, slightly techy — choose a neutral dark-blue + accent teal palette (give hex codes), smooth micro-interactions.
+
+Design & Sections (order):
+  1) Top-level <header> with logo (text), name, and a compact nav: [About] [Skills] [Projects] [Contact]
+  2) Hero section: left-aligned headline "Hi — I'm Abhijith A Kumar" with subheading "Node.js & Flutter developer — 7 years, 400+ projects." Call-to-action buttons: "View Projects" (scrolls) and "Download Resume" (link to resume.pdf). Small animated code-like background accent (subtle) or animated gradient.
+  3) About: short 2–3 sentence bio, location (optional), workflow bullet points (Backend, Mobile, APIs, Testing, CI/CD).
+  4) Skills: grid or chips for tech stack: Node.js, Express, PostgreSQL, MongoDB, Firebase, Flutter, Dart, REST, GraphQL, Docker, CI/CD. Show skill-level bars (simple width-based) or small tags.
+  5) Projects: a responsive card grid (2 columns on tablet, 1 on mobile, 3 on desktop). Each card: image (placeholder), title, short description (1 line), tech tags, link buttons: "Live" and "Code". Show 6 featured projects and a small counter: "400+ projects" visually emphasized.
+  6) Testimonials / logos bar (optional): small carousel or static logo cloud.
+  7) Contact: simple contact form (name, email, message) that uses mailto: for demo and also gracefully degrades (no server). Include social links icons (GitHub, LinkedIn, email). Provide obfuscated mailto to deter scraping.
+  8) Footer: copyright, small back-to-top button.
+
+Interactions & Animations:
+  • Smooth scroll when clicking nav/CTAs.
+  • Hover effects for buttons and project cards (scale + shadow).
+  • Animated skill bars on scroll (grow from 0 to value).
+  • Mobile nav: hamburger toggles a sliding drawer.
+  • Minimal JS: prefer CSS transitions; use IntersectionObserver for scroll-based effects.
+
+Styling specifics:
+  • Palette: background #0b1220 (very dark blue), surface cards #0f1724, primary accent #06b6a4 (teal), secondary accent #60a5fa (sky blue), muted text #9aa4b2, bright text #e6eef6.
+  • Type: use system stack (Inter-like feel). Suggested fonts: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue'.
+  • Spacing: comfortable whitespace, 12px base, 16px body, larger hero spacing.
+  • Shadows: soft, subtle, not heavy.
+
+Accessibility & SEO:
+  • All images should have meaningful alt attributes; decorative images use aria-hidden.
+  • Use <main>, <header>, <nav>, <section>, <footer>, <article> semantics.
+  • Keyboard focus styles visible for interactive elements.
+  • Include <meta name="description"> summarizing: "Abhijith A Kumar — Node.js & Flutter developer with 7 years experience and 400+ projects. Portfolio showcasing backend and mobile work."
+  • JSON-LD Person structured data with name, jobTitle, url, sameAs links.
+
+Developer notes & output requirements for generator:
+  • Output must be a single index.html file. Put all CSS inside <style> and JS inside <script>.
+  • Do not include any external CDN imports except optionally a web-safe font fallback. If using icons, prefer inline SVGs.
+  • Keep file size small. Use placeholder images (https://via.placeholder.com/) for thumbnails.
+  • Add clear code comments so it's easy to edit (sections marked: /* HERO */, /* SKILLS */).
+  • Provide sample content for 6 projects and example social links (GitHub: github.com/abhijithak, LinkedIn: linkedin.com/in/abhijithak) — these are placeholders and should be editable.
+  • Add a small snippet at the top of JS explaining how to replace placeholders (resume link, project links).
+
+Extra polish (optional but nice):
+  • Toggle for light/dark mode (persist choice in localStorage).
+  • Tiny analytics-free pageview counter (localStorage-based) showing visits.
+
+Sample meta data to include inside the HTML:
+  <title>Abhijith A Kumar — Node.js & Flutter Developer</title>
+  <meta name="description" content="Abhijith A Kumar — Node.js & Flutter developer. 7 years experience, 400+ projects. Portfolio showcasing backend, mobile and full-stack projects." />
+
+-- End of prompt. Please generate a clean single-file HTML/CSS/JS portfolio exactly matching these requirements. -->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abhijith A Kumar — Node.js & Flutter Developer</title>
+  <meta name="description" content="Abhijith A Kumar — Node.js & Flutter developer. 7 years experience, 400+ projects. Portfolio showcasing backend, mobile and full-stack projects.">
+</head>
+<body>
+  <!-- This file is a placeholder output from the prompt above. Replace with generated site content. -->
+</body>
+</html>
